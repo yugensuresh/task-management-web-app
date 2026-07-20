@@ -43,10 +43,9 @@ cd TaskForge
 ### 2. Start the backend
 
 ```bash
-cd server
+cd backend
 npm install
-# Edit .env if you want to use MongoDB Atlas
-npm run dev       # uses nodemon for hot-reload
+npm run dev 
 ```
 
 The server runs at **http://localhost:5000**
@@ -54,7 +53,7 @@ The server runs at **http://localhost:5000**
 ### 3. Start the frontend
 
 ```bash
-cd client
+cd frontend
 npm install
 npm run dev
 ```
